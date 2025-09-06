@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoLearn: Renewable Energy</title>
+  <link rel="stylesheet" href="renewable.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+      <div class="shape shape-5"></div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-icon">
+        <i class="fas fa-solar-panel"></i>
+      </div>
+      <h1 class="hero-title">EcoLearn: Renewable Energy</h1>
+      <p class="hero-subtitle">Discover the power of sustainable energy sources that are transforming our world</p>
+      <div class="hero-stats">
+        <div class="stat-pill">
+          <i class="fas fa-bolt"></i>
+          <span>Clean Energy Future</span>
+        </div>
+        <div class="stat-pill">
+          <i class="fas fa-leaf"></i>
+          <span>Zero Emissions</span>
+        </div>
+        <div class="stat-pill">
+          <i class="fas fa-globe"></i>
+          <span>Global Impact</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- Category Navigation with Enhanced Design -->
+    <div class="category-nav">
+      <div class="nav-title">
+        <h2>Explore Energy Sources</h2>
+        <p>Filter by renewable energy type</p>
+      </div>
+      <div class="category-buttons">
+        <button class="category-btn active" data-category="all">
+          <i class="fas fa-th-large"></i>
+          <span>All</span>
+        </button>
+        <button class="category-btn" data-category="solar">
+          <i class="fas fa-sun"></i>
+          <span>Solar</span>
+        </button>
+        <button class="category-btn" data-category="wind">
+          <i class="fas fa-wind"></i>
+          <span>Wind</span>
+        </button>
+        <button class="category-btn" data-category="hydro">
+          <i class="fas fa-water"></i>
+          <span>Hydro</span>
+        </button>
+        <button class="category-btn" data-category="geothermal">
+          <i class="fas fa-mountain"></i>
+          <span>Geothermal</span>
+        </button>
+        <button class="category-btn" data-category="biomass">
+          <i class="fas fa-leaf"></i>
+          <span>Biomass</span>
+        </button>
+        <button class="category-btn" data-category="tidal">
+          <i class="fas fa-wave-square"></i>
+          <span>Tidal</span>
+        </button>
+        <button class="category-btn" data-category="wave">
+          <i class="fas fa-water"></i>
+          <span>Wave</span>
+        </button>
+        <button class="category-btn" data-category="hydrogen">
+          <i class="fas fa-gas-pump"></i>
+          <span>Hydrogen</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Enhanced Fact Cards -->
+    <div class="fact-grid" id="fact-grid">
+      <div class="fact-card" data-category="solar">
+        <div class="card-glow"></div>
+        <div class="card-icon solar-icon">
+          <i class="fas fa-sun"></i>
+        </div>
+        <div class="card-content">
+          <h3>Solar Power Revolution</h3>
+          <p>Solar energy is the fastest-growing renewable energy source, with capacity increasing by over 20% annually. Modern panels can convert sunlight to electricity with 22% efficiency.</p>
+          <div class="card-stats">
+            <div class="mini-stat">
+              <strong>90%</strong>
+              <span>Cost Reduction</span>
+            </div>
+            <div class="mini-stat">
+              <strong>1TW+</strong>
+              <span>Global Capacity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fact-card" data-category="wind">
+        <div class="card-glow"></div>
+        <div class="card-icon wind-icon">
+          <i class="fas fa-wind"></i>
+        </div>
+        <div class="card-content">
+          <h3>Wind Energy Giants</h3>
+          <p>Modern wind turbines can power over 2,500 homes annually. Offshore wind farms generate 50% more energy than onshore installations.</p>
+          <div class="card-stats">
+            <div class="mini-stat">
+              <strong>15MW</strong>
+              <span>Largest Turbine</span>
+            </div>
+            <div class="mini-stat">
+              <strong>35%</strong>
+              <span>Efficiency Rate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fact-card" data-category="hydro">
+        <div class="card-glow"></div>
+        <div class="card-icon hydro-icon">
+          <i class="fas fa-water"></i>
+        </div>
+        <div class="card-content">
+          <h3>Hydropower Dominance</h3>
+          <p>Hydroelectric power provides 16% of global electricity and 60% of all renewable energy. It's the world's oldest and most established renewable technology.</p>
+          <div class="card-stats">
+            <div class="mini-stat">
+              <strong>1.3TW</strong>
+              <span>Global Capacity</span>
+            </div>
+            <div class="mini-stat">
+              <strong>90%</strong>
+              <span>Efficiency Rate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fact-card" data-category="geothermal">
+        <div class="card-glow"></div>
+        <div class="card-icon geothermal-icon">
+          <i class="fas fa-mountain"></i>
+        </div>
+        <div class="card-content">
+          <h3>Earth's Hidden Power</h3>
+          <p>Geothermal energy taps into Earth's core heat, providing 24/7 reliable power with the smallest land footprint of any energy source.</p>
+          <div class="card-stats">
+            <div class="mini-stat">
+              <strong>15GW</strong>
+              <span>Global Capacity</span>
+            </div>
+            <div class="mini-stat">
+              <strong>95%</strong>
+              <span>Uptime Rate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fact-card" data-category="biomass">
+        <div class="card-glow"></div>
+        <div class="card-icon biomass-icon">
+          <i class="fas fa-leaf"></i>
+        </div>
+        <div class="card-content">
+          <h3>Waste to Energy</h3>
+          <p>Biomass converts organic waste into clean energy, reducing landfill methane emissions by 90% while generating electricity and heat.</p>
+          <div class="card-stats">
+            <div class="mini-stat">
+              <strong>130GW</strong>
+              <span>Global Capacity</span>
+            </div>
+            <div class="mini-stat">
+              <strong>50%</strong>
+              <span>CO2 Reduction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fact-card" data-category="tidal">
+        <div class="card-glow"></div>
+        <div class="card-icon tidal-icon">
+          <i class="fas fa-wave-square"></i>
+        </div>
+        <div class="card-content">
+          <h3>Predictable Ocean Power</h3>
+          <p>Tidal energy is the most predictable renewable source, with tide patterns known centuries in advance. It can generate power for 10+ hours daily.</p>
+          <div class="card-stats">
+            <div class="mini-stat">
+              <strong>500MW</strong>
+              <span>Current Capacity</span>
+            </div>
+            <div class="mini-stat">
+              <strong>100%</strong>
+              <span>Predictability</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fact-card" data-category="wave">
+        <div class="card-glow"></div>
+        <div class="card-icon wave-icon">
+          <i class="fas fa-water"></i>
+        </div>
+        <div class="card-content">
+          <h3>Ocean Wave Energy</h3>
+          <p>Wave energy has enormous potential with 2TW of theoretical global capacity. Waves carry energy efficiently across vast ocean distances.</p>
+          <div class="card-stats">
+            <div class="mini-stat">
+              <strong>2TW</strong>
+              <span>Global Potential</span>
+            </div>
+            <div class="mini-stat">
+              <strong>30kW/m</strong>
+              <span>Wave Power</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fact-card" data-category="hydrogen">
+        <div class="card-glow"></div>
+        <div class="card-icon hydrogen-icon">
+          <i class="fas fa-gas-pump"></i>
+        </div>
+        <div class="card-content">
+          <h3>Green Hydrogen Future</h3>
+          <p>Green hydrogen produced from renewable energy can decarbonize steel, shipping, and aviation. It stores energy for months with zero emissions.</p>
+          <div class="card-stats">
+            <div class="mini-stat">
+              <strong>80MT</strong>
+              <span>Annual Production</span>
+            </div>
+            <div class="mini-stat">
+              <strong>0</strong>
+              <span>Emissions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Enhanced Info Section -->
+    <div class="info-section">
+      <div class="section-header">
+        <h2>The Renewable Revolution</h2>
+        <div class="header-line"></div>
+      </div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>Exponential Growth</h3>
+          <p>Renewable energy capacity has tripled in the last decade, with solar and wind leading the transformation to clean energy.</p>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fas fa-coins"></i>
+          </div>
+          <h3>Economic Benefits</h3>
+          <p>Renewables now provide the cheapest electricity in history, creating millions of jobs while reducing energy costs globally.</p>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Energy Security</h3>
+          <p>Domestic renewable resources reduce dependence on fossil fuel imports, providing energy independence and price stability.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Stats -->
+    <div class="stats-section">
+      <div class="section-header">
+        <h2>Global Impact</h2>
+        <div class="header-line"></div>
+      </div>
+      <div class="stats-container">
+        <div class="stat-item">
+          <div class="stat-icon">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <div class="stat-number" data-target="29">0</div>
+          <div class="stat-text">% of global electricity from renewables</div>
+          <div class="stat-bar">
+            <div class="stat-progress" style="width: 29%"></div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">
+            <i class="fas fa-arrow-down"></i>
+          </div>
+          <div class="stat-number" data-target="90">0</div>
+          <div class="stat-text">% drop in solar costs since 2009</div>
+          <div class="stat-bar">
+            <div class="stat-progress" style="width: 90%"></div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="stat-number" data-target="13">0</div>
+          <div class="stat-text">Million jobs in renewable energy</div>
+          <div class="stat-bar">
+            <div class="stat-progress" style="width: 65%"></div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <div class="stat-number" data-target="2.6">0</div>
+          <div class="stat-text">Billion tons of CO₂ avoided annually</div>
+          <div class="stat-bar">
+            <div class="stat-progress" style="width: 75%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="cta-section">
+      <div class="cta-content">
+        <h2>Ready to Learn More?</h2>
+        <p>Dive deeper into sustainable energy solutions and discover how you can contribute to a cleaner future.</p>
+        <div class="cta-buttons">
+          <a href="quiz.html" class="cta-btn primary">
+            <i class="fas fa-play"></i>
+            Take the Quiz
+          </a>
+          <a href="resources.html" class="cta-btn secondary">
+            <i class="fas fa-book"></i>
+            Explore Resources
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back Button -->
+    <div class="back-button">
+      <a href="index.html" class="back-btn">
+        <i class="fas fa-arrow-left"></i>
+        <span>Back to Home</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Enhanced Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <h3>EcoLearn</h3>
+          <p>Empowering sustainable education for a greener tomorrow</p>
+        </div>
+        <div class="footer-links">
+          <div class="link-group">
+            <h4>Learn</h4>
+            <a href="#solar">Solar Energy</a>
+            <a href="#wind">Wind Power</a>
+            <a href="#hydro">Hydropower</a>
+          </div>
+          <div class="link-group">
+            <h4>Resources</h4>
+            <a href="#calculator">Energy Calculator</a>
+            <a href="#news">Latest News</a>
+            <a href="#research">Research</a>
+          </div>
+          <div class="link-group">
+            <h4>Connect</h4>
+            <a href="#newsletter">Newsletter</a>
+            <a href="#community">Community</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-social">
+        <h4>Share the Knowledge</h4>
+        <div class="social-sharing">
+          <a href="https://www.facebook.com/sharer/sharer.php?u=https://ecolearn.org" target="_blank">
+            <i class="fab fa-facebook"></i>
+            <span>Facebook</span>
+          </a>
+          <a href="https://twitter.com/intent/tweet?text=Learn%20about%20renewable%20energy%20with%20EcoLearn!&url=https://ecolearn.org" target="_blank">
+            <i class="fab fa-twitter"></i>
+            <span>Twitter</span>
+          </a>
+          <a href="#" target="_blank">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="#" target="_blank">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 EcoLearn. All rights reserved. | Privacy Policy | Terms of Service</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="renewable.js"></script>
+</body>
+</html>

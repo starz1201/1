@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoSorter Pro - Enhanced Recycling Game</title>
+    <link rel="stylesheet" href="test3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🌱 EcoSorter Pro</h1>
+            <p>Master the art of recycling and become an environmental champion!</p>
+        </div>
+
+        <div class="score-board">
+            <div class="stat-item">
+                <div class="stat-label">Score</div>
+                <div class="stat-value" id="score">0</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Time</div>
+                <div class="stat-value timer" id="timer">60</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Level</div>
+                <div class="stat-value" id="level">1</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Streak</div>
+                <div class="stat-value streak" id="streak">0</div>
+            </div>
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="progress-text">Progress to Level <span id="next-level">2</span></div>
+        </div>
+
+        <div class="game-area">
+            <div class="bins-container">
+                <div class="recycling-bin" data-type="paper">
+                    <div class="bin-icon paper"><i class="fas fa-file-alt"></i></div>
+                    <div class="bin-label">Paper</div>
+                    <div class="bin-counter">0</div>
+                </div>
+                <div class="recycling-bin" data-type="plastic">
+                    <div class="bin-icon plastic"><i class="fas fa-wine-bottle"></i></div>
+                    <div class="bin-label">Plastic</div>
+                    <div class="bin-counter">0</div>
+                </div>
+                <div class="recycling-bin" data-type="glass">
+                    <div class="bin-icon glass"><i class="fas fa-wine-glass"></i></div>
+                    <div class="bin-label">Glass</div>
+                    <div class="bin-counter">0</div>
+                </div>
+                <div class="recycling-bin" data-type="metal">
+                    <div class="bin-icon metal"><i class="fas fa-tools"></i></div>
+                    <div class="bin-label">Metal</div>
+                    <div class="bin-counter">0</div>
+                </div>
+                <div class="recycling-bin" data-type="organic">
+                    <div class="bin-icon organic"><i class="fas fa-leaf"></i></div>
+                    <div class="bin-label">Organic</div>
+                    <div class="bin-counter">0</div>
+                </div>
+            </div>
+
+            <div class="items-container" id="items-container">
+                <!-- Items will be generated dynamically -->
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <button id="start-btn" class="control-btn start-btn">
+                <i class="fas fa-play"></i> Start Game
+            </button>
+            <button id="pause-btn" class="control-btn pause-btn" disabled>
+                <i class="fas fa-pause"></i> Pause
+            </button>
+            <button id="reset-btn" class="control-btn reset-btn">
+                <i class="fas fa-refresh"></i> Reset
+            </button>
+            <button id="hint-btn" class="control-btn hint-btn">
+                <i class="fas fa-lightbulb"></i> Hint (<span id="hint-count">3</span>)
+            </button>
+        </div>
+
+        <div class="feedback" id="feedback"></div>
+        
+        <div class="multiplier-display" id="multiplier-display">
+            <span>Streak Bonus: x<span id="multiplier-value">1</span></span>
+        </div>
+
+        <div class="achievements-panel" id="achievements-panel">
+            <h3>🏆 Achievements</h3>
+            <div class="achievements-grid" id="achievements-grid">
+                <!-- Achievement badges will be added dynamically -->
+            </div>
+        </div>
+
+        <div class="game-over-screen" id="game-over-screen">
+            <div class="game-over-content">
+                <h2 id="game-over-title">Game Over!</h2>
+                <div class="final-stats">
+                    <div class="final-stat">
+                        <span class="stat-icon">🎯</span>
+                        <span class="stat-label">Final Score</span>
+                        <span class="stat-value" id="final-score">0</span>
+                    </div>
+                    <div class="final-stat">
+                        <span class="stat-icon">📊</span>
+                        <span class="stat-label">Accuracy</span>
+                        <span class="stat-value" id="final-accuracy">0%</span>
+                    </div>
+                    <div class="final-stat">
+                        <span class="stat-icon">🔥</span>
+                        <span class="stat-label">Best Streak</span>
+                        <span class="stat-value" id="final-streak">0</span>
+                    </div>
+                    <div class="final-stat">
+                        <span class="stat-icon">♻️</span>
+                        <span class="stat-label">Items Sorted</span>
+                        <span class="stat-value" id="final-items">0</span>
+                    </div>
+                </div>
+                <p id="performance-message"></p>
+                <div class="new-achievements" id="new-achievements"></div>
+                <button id="play-again-btn" class="control-btn start-btn">
+                    <i class="fas fa-play"></i> Play Again
+                </button>
+            </div>
+        </div>
+
+        <div class="tutorial-overlay" id="tutorial-overlay">
+            <div class="tutorial-content">
+                <h2>🎮 How to Play</h2>
+                <div class="tutorial-steps">
+                    <div class="tutorial-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Drag & Drop</h3>
+                            <p>Drag recyclable items to the correct bins</p>
+                        </div>
+                    </div>
+                    <div class="tutorial-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Build Streaks</h3>
+                            <p>Get consecutive correct answers for bonus points</p>
+                        </div>
+                    </div>
+                    <div class="tutorial-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Level Up</h3>
+                            <p>Earn points to unlock new levels and challenges</p>
+                        </div>
+                    </div>
+                    <div class="tutorial-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Use Hints</h3>
+                            <p>Click hint button when you're stuck (limited uses)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="recycling-guide">
+                    <h3>♻️ Recycling Guide</h3>
+                    <div class="guide-grid">
+                        <div class="guide-item">
+                            <i class="fas fa-file-alt paper"></i>
+                            <span>Paper: Newspapers, books, cardboard</span>
+                        </div>
+                        <div class="guide-item">
+                            <i class="fas fa-wine-bottle plastic"></i>
+                            <span>Plastic: Bottles, containers, bags</span>
+                        </div>
+                        <div class="guide-item">
+                            <i class="fas fa-wine-glass glass"></i>
+                            <span>Glass: Bottles, jars, containers</span>
+                        </div>
+                        <div class="guide-item">
+                            <i class="fas fa-tools metal"></i>
+                            <span>Metal: Cans, foil, small metal items</span>
+                        </div>
+                        <div class="guide-item">
+                            <i class="fas fa-leaf organic"></i>
+                            <span>Organic: Food scraps, yard waste</span>
+                        </div>
+                    </div>
+                </div>
+                <button id="start-tutorial-btn" class="control-btn start-btn">
+                    <i class="fas fa-play"></i> Start Playing!
+                </button>
+            </div>
+        </div>
+
+        <div class="particle-container" id="particle-container"></div>
+    </div>
+
+        <script src="test3.js"></script>
+
+</body>
+</html>
